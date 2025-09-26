@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>포트폴리오 샘플</title>
+
+    <link rel="stylesheet" href="css/global.css" />
+    <!-- Link Swiper's CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Font Awsome -->
+    <script
+      src="https://kit.fontawesome.com/51153cda5c.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="js/swiper.js" defer></script>
+    <script src="js/tabMenu.js" defer></script>
+    <script src="js/modal.js" defer></script>
+    <script src="js/animation.js" defer></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/viewerjs@1.11.6/dist/viewer.min.css">
+  </head>
+  <body>
+    <div class="wrap">
+      <!-- 헤더 영역 -->
+      <header class="header">
+        <div class="header-inner ">
+          <div class="logo">
+            <a href="#">
+              <!-- <img src="" alt=""> -->
+              <span>LOGO</span>
+            </a>
+          </div>
+
+          <nav class="nav">
+            <ul class="gnb">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#project">My Design</a></li>
+              <li><a href="#work">공모전</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <!-- 메인 영역 -->
+<main class="main">
+  <!-- 메인 비주얼 영역 -->
+  <section id="home" class="hero-section">
+    <div class="section-inner scroll-fade-up">
+      
+      <!-- 비디오 -->
+      <video autoplay muted loop playsinline class="hero-img">
+        <source src="video/Comp 1.mp4" type="video/mp4">
+      </video>
+
+          </div>
+        </section>
+        <!-- 프로젝트 영역 -->
+        <section id="project" class="project-section">
+  <div class="section-inner scroll-fade-up">
+    <div class="section-title ">
+       <span class="sub-title">프로젝트</span>
+  <h2 class="title">My Design</h2>
+   <h2 class="sub-title-description">옆으로 스와이프 / 클릭 후 확대 가능</h2>
+    </div>
+
+    <!-- 탭 버튼 -->
+    <div class="tab-button ">
+      <ul>
+        <li class="active"><a href="javascript:void(0)">Card</a></li>
+<li><a href="javascript:void(0)">Video</a></li>
+      </ul>
+    </div>
+
+    <!-- 탭 컨텐츠 -->
+    <div class="tab-contents">
+      <ul>
+        <!-- Web 탭 -->
+        <li id="web" class="active">
+          <div class="web">
+            <div class="swiper project-swiper">
+              <div class="swiper-wrapper">
+                <!-- 카드 1 -->
+                <div class="swiper-slide">
+                  <div class="card">
+                    <figure>
+                      <img src="images/치킨1-50.jpg" alt="프로젝트1">
+                    </figure>
+                    <div class="info">
+                      <div class="card-title"><h2>제목 1</h2></div>
+                      
+                    </div>
+                  </div>
+                </div>
+                <!-- 카드 2 -->
+                <div class="swiper-slide">
+                  <div class="card">
+                    <figure>
+                      <img src="images/말차딸기라떼.jpg" alt="프로젝트2">
+                    </figure>
+                    <div class="info">
+                      <div class="card-title"><h2>제목 2</h2></div>
+                     
+                    </div>
+                  </div>
+                </div>
+                <!-- 카드 3 -->
+                <div class="swiper-slide">
+                  <div class="card">
+                    <figure>
+                      <img src="images/카드뉴스_MZ.jpg" alt="프로젝트3">
+                    </figure>
+                    <div class="info">
+                      <div class="card-title"><h2>제목 3</h2></div>
+                     
+                    </div>
+                  </div>
+                </div>
+                <!-- 카드 4 -->
+                <div class="swiper-slide">
+                  <div class="card">
+                    <figure>
+                      <img src="images/그린 두방병원.jpg" alt="프로젝트4">
+                    </figure>
+                    <div class="info">
+                      <div class="card-title"><h2>제목 4</h2></div>
+                      
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- 컨트롤러 -->
+              <div class="swiper-button-next"></div>
+              <div class="swiper-button-prev"></div>
+              <div class="swiper-pagination"></div>
+              <div class="swiper-pagination project-pagination"></div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Media 탭 -->
+        <li id="media">
+  <div class="media-container">
+    <div class="main-video-player">
+      <video controls playsinline>
+        <source src="video/Comp 1.mp4" type="video/mp4" />
+      </video>
+      <div class="video-info">
+        <h2>제목입니다.</h2>
+        <p>제목입니다.</p>
+      </div>
+    </div>
+
+    <div class="video-thumbnail-list">
+      <div class="thumbnail-card active" data-video-src="video/comp 1.mp4" data-video-title="제목입니다." data-video-subtitle="제목입니다.">
+        <figure>
+          <video>
+            <source src="video/Comp 1.mp4" type="video/mp4" />
+          </video>
+        </figure>
+        <div class="info">
+          <div class="card-title">
+            <h2>제목입니다.</h2>
+          </div>
+        </div>
+      </div>
+      <div class="thumbnail-card" data-video-src="video/250918_상생페이백.mp4" data-video-title="Media Project 2" data-video-subtitle="제목입니다.">
+        <figure>
+          <video>
+            <source src="video/250918_상생페이백.mp4" type="video/mp4" />
+          </video>
+        </figure>
+        <div class="info">
+          <div class="card-title">
+            <h2>Media Project 2</h2>
+          </div>
+        </div>
+      </div>
+      <div class="thumbnail-card" data-video-src="video/283533.mp4" data-video-title="Media Project 3" data-video-subtitle="제목입니다.">
+        <figure>
+          <video>
+            <source src="video/283533.mp4" type="video/mp4" />
+          </video>
+        </figure>
+        <div class="info">
+          <div class="card-title">
+            <h2>Media Project 3</h2>
+          </div>
+        </div>
+      </div>
+      <div class="thumbnail-card" data-video-src="video/283533.mp4" data-video-title="Media Project 4" data-video-subtitle="제목입니다.">
+        <figure>
+          <video>
+            <source src="video/283533.mp4" type="video/mp4" />
+          </video>
+        </figure>
+        <div class="info">
+          <div class="card-title">
+            <h2>Media Project 4</h2>
+            </div>
+        </div>
+      </div>
+      <div class="thumbnail-card" data-video-src="video/283533.mp4" data-video-title="Media Project 5" data-video-subtitle="제목입니다.">
+        <figure>
+          <video>
+            <source src="video/283533.mp4" type="video/mp4" />
+          </video>
+        </figure>
+        <div class="info">
+          <div class="card-title">
+            <h2>Media Project 5</h2>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</li>
+
+  </div>
+</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+        <!-- 작업 영역 -->
+        <section id="work" class="work-section">
+          <div class="section-inner scroll-fade-up">
+            <div class="section-title">
+              <span class="sub-title">공모전</span>
+              <h2 class="title">공모전 수상이력</h2>
+            </div>
+            <div class="img-carousel">
+  <div class="img-card">
+    <figure>
+      <img src="https://picsum.photos/400/400?random=1" alt="">
+      <img src="https://picsum.photos/400/400?random=2" alt="">
+    </figure>
+      <div class="work-info">
+            <h3>대회 제목 1</h3>
+            <p>수상 내용: 최우수상</p>
+            <p>제작 기간: 2024.05 ~ 2024.06</p>
+        </div>
+  </div>
+  <div class="img-card">
+    <figure>
+      <img src="https://picsum.photos/400/400?random=3" alt="">
+      <img src="https://picsum.photos/400/400?random=4" alt="">
+    </figure>
+      <div class="work-info">
+            <h3>대회 제목 1</h3>
+            <p>수상 내용: 최우수상</p>
+            <p>제작 기간: 2024.05 ~ 2024.06</p>
+        </div>
+  </div>
+  <div class="img-card">
+    <figure>
+      <img src="https://picsum.photos/400/400?random=5" alt="">
+      <img src="https://picsum.photos/400/400?random=6" alt="">
+    </figure>
+      <div class="work-info">
+            <h3>대회 제목 1</h3>
+            <p>수상 내용: 최우수상</p>
+            <p>제작 기간: 2024.05 ~ 2024.06</p>
+        </div>
+  </div>
+</div>
+              </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- 연락 영역 -->
+<section id= "contact" class="about-footer">
+  
+   <!-- 배경 비디오 -->
+  <video class="bg-video" autoplay muted loop playsinline>
+    <source src="video/283533.mp4" type="video/mp4" />
+  </video>
+
+  <!-- 대각선 박스 -->
+  <div class="diagonal-box scroll-fade-left">
+    <div class="box-content">
+      <h2>Designer</h2>
+      <pre>Name: 하상철</pre>
+      <pre>자기소개 내용...</pre>
+    </div>
+  </div>
+
+  <!-- 푸터 -->
+  <footer>
+  <div class="btmenu">
+    <a href="https://www.instagram.com/your_instagram_id" target="_blank">
+      <img src="images/instagram.png" alt="인스타그램" />
+    </a>
+    <a href="https://www.youtube.com/@%EC%B4%88%EA%B0%84%EB%8B%A8%ED%8A%B8%EB%A0%8C%EB%93%9C" target="_blank">
+      <img src="images/youtube.png" alt="유튜브" />
+    </a>
+    <a href="https://open.kakao.com/o/your_kakao_link" target="_blank">
+      <img src="images/kakaotalk.png" alt="카카오톡" />
+    </a>
+    <a href="https://sponge-move-597.notion.site/248c98a6bcc8809b92b4f8927be5e5af?source=copy_link" target="_blank">
+      <img src="images/Notion.png" alt="노션" />
+    </a>
+  </div>
+  <div class="copy">Copyright 2025. ABC All Rights Reserved.</div>
+</footer>
+ <script src="https://cdn.jsdelivr.net/npm/viewerjs@1.11.6/dist/viewer.min.js"></script>
+</section>
+
+    </main>
+    <!-- Swiper JS -->
+    <script>
+      const swBanner = new Swiper(".sw-banner", {
+        slidesPerView: 3,
+        spaceBetween: 30,
+        loop: true,
+        autoplay: {
+          delay: 2500,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+
+      const slides = document.querySelectorAll(".sw-banner .swiper-slide");
+      slides.forEach((slide) => {
+        slide.addEventListener("mouseenter", () => swBanner.autoplay.stop());
+        slide.addEventListener("mouseleave", () => swBanner.autoplay.start());
+      });
+
+      // 🔥 메뉴 클릭 시 해당 섹션으로 부드럽게 이동
+      const naviLinks = document.querySelectorAll(".gnb a");
+      naviLinks.forEach((link) => {
+        link.addEventListener("click", (e) => {
+          e.preventDefault();
+          const targetId = link.getAttribute("href");
+          const targetEl = document.querySelector(targetId);
+          if (targetEl) {
+            targetEl.scrollIntoView({ behavior: "smooth" });
+          }
+        });
+      });
+      
+    </script>
+  </body>
+</html>
